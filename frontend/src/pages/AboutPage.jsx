@@ -43,7 +43,7 @@ const TEAM_MEMBERS = [
         badge: 'Team Lead',
         roleLine: 'Full-Stack Engineer & AI Systems Developer',
         bio: 'Led the architecture and overall build of Aura AI — the Flask REST API backend, React frontend shell, Groq GPT-OSS inference pipeline, and the document scoring systems that power the mentor, resume and interview tools.',
-        github: 'https://github.com/kartik-pareek-ai',
+        github: 'https://github.com/kartikkparik',
         linkedin: 'https://www.linkedin.com/in/kartikpareekai',
         accent: 'var(--primary)',
     },

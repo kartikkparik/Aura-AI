@@ -37,7 +37,7 @@ def test_team_context_block_has_facts_and_links():
     for name in ("Kartik Pareek", "Vijay Dhakad", "Anubhav Joshi"):
         assert name in block
     assert "Poornima University" in block
-    assert "github.com/kartik-pareek-ai" in block
+    assert "github.com/kartikkparik" in block
     assert "linkedin.com/in/vijay-dhakad-56ba2b388" in block
     assert "never invent" in block.lower() or "Do NOT fabricate" in block
 
