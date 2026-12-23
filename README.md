@@ -89,7 +89,7 @@ Interview sessions are ephemeral: held in memory only, expire after 30 minutes o
 
 ```bash
 # 1. Backend
-git clone https://github.com/kartik-pareek-ai/Aura-AI.git && cd Aura-AI/backend
+git clone https://github.com/kartikkparik/Aura-AI.git && cd Aura-AI/backend
 cp .env.example .env        # then set GROQ_API_KEY and SECRET_KEY
 pip install -r requirements.txt
 python app.py               # → http://localhost:5000
@@ -161,6 +161,6 @@ Built with Flask, React, Vite, Tailwind CSS, and the Groq API. Aura AI was creat
 
 ## Contributors
 
-- Kartik Pareek — team lead · [kartik-pareek-ai](https://github.com/kartik-pareek-ai)
+- Kartik Pareek — team lead · [kartikkparik](https://github.com/kartikkparik)
 - Vijay Dhakad — contributor · [vijaydhakad9](https://github.com/vijaydhakad9)
 - Anubhav Joshi — contributor · [AnavJoshi](https://github.com/AnavJoshi)

@@ -24,7 +24,7 @@ TEAM = [
     {
         "name": "Kartik Pareek",
         "role": "Team Lead — full-stack architecture, Flask API backend, React frontend",
-        "github": "kartik-pareek-ai",
+        "github": "kartikkparik",
         "linkedin": "https://www.linkedin.com/in/kartikpareekai",
     },
     {
